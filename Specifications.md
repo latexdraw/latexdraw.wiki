@@ -1,1 +1,3 @@
-This page gathers the specifications of new future features of latexdraw.
+This page gathers the specifications of some latexdraw's features.
+
+* [moveCameraHand](Specifications-moveCameraHand)
