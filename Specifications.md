@@ -1,0 +1,1 @@
+This page gathers the specifications of new future features of latexdraw.
