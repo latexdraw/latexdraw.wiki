@@ -1,6 +1,6 @@
 ### The Latexdraw manual
 
-[Manual](Manual)
+[Manual](https://github.com/arnobl/latexdraw/wiki/Manual)
 
 
 ### Developers
