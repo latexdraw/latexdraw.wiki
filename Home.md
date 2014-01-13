@@ -1,5 +1,7 @@
-Welcome to the latexdraw wiki!
 
+## The Latexdraw manual
+
+[Manual](Manual)
 
 
 ## Developers
