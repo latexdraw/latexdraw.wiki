@@ -7,6 +7,7 @@ Latexdraw is a vector-drawing editor for LaTeX. It uses the graphical LaTeX lang
 The PSTricks code corresponding to the current drawing is automatically generated and updated in its dedicated tab 'PST'.
 ![PST Code](http://latexdraw.sourceforge.net/images2/screenshotPST.png)
 
+## Shapes
 Various shapes can be created by clicking on the corresponding button.
 
 ![lines](http://latexdraw.sourceforge.net/images2/joinedLines.png)
