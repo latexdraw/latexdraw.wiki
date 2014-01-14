@@ -26,3 +26,10 @@ Rectangles, ellipses, triangle, and rhombuses can be created using the same proc
 ![circle](http://latexdraw.sourceforge.net/images2/circle.png)
 ![Arc](http://latexdraw.sourceforge.net/images2/Arc.png)
 Squares circles, and arcs can be created using the same process: a drag-and-drop (DnD, press-move*-release) must be performed on the canvas to produce the shape. Contrary to rectangles and co, the position of the mouse pressure identifies the centre of the shape. Moving the mouse thus defines their width. Pressing the key 'escape' during the editing stops the process.
+
+![Grid](http://latexdraw.sourceforge.net/images2/grid.png)
+![Axes](http://latexdraw.sourceforge.net/images2/axes.png)
+Grids and axes can be created by clicking on the canvas.
+
+![Text](http://latexdraw.sourceforge.net/images2/text.png)
+As grids and axes, text shapes can be created by clicking on the canvas. Then, a text field appears to define the text following the LaTeX format.
