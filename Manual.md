@@ -60,3 +60,26 @@ Then, you can check that:
 * There is no LaTeX error
 * You have LaTeX and all the PSTricks packages installed
 * You specific correctly the folder that contains the LaTeX binaries (mostly for Windows): go in the preference dialogue box ("edit" -> "preferences") and set the folder ("LaTeX" tab -> "LaTeX binaries folder")
+
+## Editing shapes
+
+### Selecting shapes
+
+Shapes can be selected in the selection mode (button ![selection mode](http://latexdraw.sourceforge.net/images2/select.png)). A shape can be selected by clicking on it or by doing a drag-and-drop on the canvas to intersect the wanted shapes. All the shapes can be selected using the shortcut "ctrl+A".
+
+### Translating/scaling/rotating shapes
+
+When shapes are selected, handlers appear.
+
+![Handlers](http://latexdraw.sourceforge.net/images2/handlers.png)
+
+2 standard handlers exists: a unique rotation handler ![rotation handler](http://latexdraw.sourceforge.net/images2/rotationHandler.png) and 8 scaling handlers. Pressing on a handler and moving it rotates or scales the selected shape(s).
+When shapes are selected they can be moved by:
+* left-pressing on one of the selected shapes and moving the mouse.
+* right-pressing anywhere on the canvas and moving the mouse.
+
+### Editing shape properties
+
+
+
+
