@@ -93,4 +93,5 @@ All the other properties can be edited using the widgets located in the toolbar 
 * **After having created shapes** you can select them and set properties. In this case, the properties will be applied to the selected shapes only.
 
 The different properties are grouped by concern:
-* ![Line TB](http://latexdraw.sourceforge.net/images2/lineTB.png) This toolbar allows the editing of the border line of shapes (thickness, colour, line style, border position, corner roundness).
+* ![Line TB](http://latexdraw.sourceforge.net/images2/lineTB.png) This toolbar allows the editing of the border line of shapes: thickness, colour, line style, border position, corner roundness.
+* ![Dble border TB](http://latexdraw.sourceforge.net/images2/dbleBordTB.png) This toolbar concerns the double border line of shapes: having double border line or not, the colour of the gap; the size of the gap.
