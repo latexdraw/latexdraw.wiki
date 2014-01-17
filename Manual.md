@@ -80,6 +80,13 @@ When shapes are selected they can be moved by:
 
 ### Editing shape properties
 
+Some shapes provide users with handlers to edit some specific properties. For arcs, 2 rectangular handlers exist to set the arc angles. Drag-n-droping them changes the arc's angles.
+
+![Arc handler](http://latexdraw.sourceforge.net/images2/arcHandlers.png)
+
+Similarly, polygons, lines, and bézier curves have rectangular handler to move each point. Drag-n-droping them moves the targeted point. Bézier curves also have rounded handlers to edit the control points of each points.
+
+![Bezier handlers](http://latexdraw.sourceforge.net/images2/bezierHandlers.png)
 
 
 
