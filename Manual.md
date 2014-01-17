@@ -80,7 +80,7 @@ When shapes are selected they can be moved by:
 
 ### Editing shape properties
 
-Some shapes provide users with handlers to edit some specific properties. For arcs, 2 rectangular handlers exist to set the arc angles. Drag-n-droping them changes the arc's angles.
+Some shapes provide with handlers to edit some specific properties. For arcs, 2 rectangular handlers exist to set the arc angles. Drag-n-droping them changes the arc's angles.
 
 ![Arc handler](http://latexdraw.sourceforge.net/images2/arcHandlers.png)
 
@@ -88,5 +88,9 @@ Similarly, polygons, lines, and bézier curves have rectangular handler to move 
 
 ![Bezier handlers](http://latexdraw.sourceforge.net/images2/bezierHandlers.png)
 
+All the other properties can be edited using the widgets located in the toolbar at the bottom of the user interface. There is 2 ways for setting shape properties:
+* **Before creating a shape** you can set properties (i.e. customising the pencil). Then, these properties will be applied to all the shapes created afterwards.
+* **After having created shapes** you can select them and set properties. In this case, the properties will be applied to the selected shapes only.
 
-
+The different properties are grouped by concern:
+* 
