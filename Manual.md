@@ -67,7 +67,7 @@ If a text is not rendered in LaTeX, check the error message: put the cursor over
 ![Error log](http://latexdraw.sourceforge.net/images2/logError.png)
 
 Then, you can check that:
-* All the required packages are used
+* All the required packages are used. Maybe some math or internationalisation packages are missing. Check the wikibook on LaTeX, notably the [internationalisation](https://en.wikibooks.org/wiki/LaTeX/Internationalization) and [math](https://en.wikibooks.org/wiki/LaTeX/Mathematics) pages.
 * There is no LaTeX error
 * You have LaTeX and all the PSTricks packages installed
 * You specific correctly the folder that contains the LaTeX binaries (mostly for Windows): go in the preference dialogue box ("edit" -> "preferences") and set the folder ("LaTeX" tab -> "LaTeX binaries folder")
