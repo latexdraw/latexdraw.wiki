@@ -1,3 +1,10 @@
+* [Presentation](https://github.com/arnobl/latexdraw/wiki/Manual#presentation)
+* [Shapes](https://github.com/arnobl/latexdraw/wiki/Manual#shapes)
+* [LaTeX text rendering](https://github.com/arnobl/latexdraw/wiki/Manual#latex-text-rendering)
+* [Editing shapes](https://github.com/arnobl/latexdraw/wiki/_preview#editing-shapes)
+
+
+## Presentation
 ![screenshot](http://latexdraw.sourceforge.net/images2/screenshot.png)
 
 Latexdraw is a vector-drawing editor for LaTeX. It uses the graphical LaTeX language PSTricks for producing either:
