@@ -56,7 +56,11 @@ PSTricks code can be inserted in the drawing (converted in shapes). Clicking on 
 ![Text in LaTeX](http://latexdraw.sourceforge.net/images/textAdded.png)
 ![Adding text](http://latexdraw.sourceforge.net/images2/addingText2.png)
 
-Texts added to a drawing can be rendered in LaTeX. LaTeX commands may need specific packages to be complied. These packages can be defined by clicking on the button: ![LaTeX package icon](http://latexdraw.sourceforge.net/images2/text.png) at the bottom of the user interface. A text area appears and the package can be put there. Recurrent packages can be put in the preferences dialogue box (Edit -> Preferences -> LaTeX tab).
+Texts added to a drawing can be rendered in LaTeX. LaTeX commands may need specific packages to be complied. These packages can be defined by clicking on the button: ![LaTeX package icon](http://latexdraw.sourceforge.net/images2/text.png) at the bottom of the user interface. A text area appears and the package can be put there. 
+![Adding packages](http://latexdraw.sourceforge.net/images2/textpackages.png)
+
+Recurrent packages can be put in the preferences dialogue box (Edit -> Preferences -> LaTeX tab).
+![Adding packages](http://latexdraw.sourceforge.net/images2/prefpackages.png)
 
 If a text is not rendered in LaTeX, check the error message: put the cursor over the text, the error message should appear. 
 
