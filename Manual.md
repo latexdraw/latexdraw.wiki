@@ -11,7 +11,7 @@ Latexdraw is a vector-drawing editor for LaTeX. It uses the graphical LaTeX lang
 * PSTricks code that can be integrated into LaTeX documents.
 * PS/PDF pictures that can be included into LaTeX documents without any compilation constraint.
 
-The PSTricks code corresponding to the current drawing is automatically generated and updated in its dedicated tab 'PST'.
+The PSTricks code corresponding to the current drawing is automatically generated and updated in its dedicated tab `PST`.
 ![PST Code](http://latexdraw.sourceforge.net/images2/screenshotPST.png)
 
 ## Shapes
@@ -21,18 +21,18 @@ Various shapes can be created by clicking on the corresponding button.
 ![polygon](http://latexdraw.sourceforge.net/images2/polygon.png)
 ![Bézier](http://latexdraw.sourceforge.net/images2/closedBezier.png)
 ![Bézier](http://latexdraw.sourceforge.net/images2/bezierCurve.png)
-Lines, polygons, and Bézier curves can be created by clicking on the drawing area (the canvas). Left-clicking adds a point. Right-clicking or middle-clicking stops the creation. Simple lines (2 points) or chained-lines (more than 2 points) can be produced. A polygon must contains at least 3 points. Pressing the key 'escape' during the editing stops the process.
+Lines, polygons, and Bézier curves can be created by clicking on the drawing area (the canvas). Left-clicking adds a point. Right-clicking or middle-clicking stops the creation. Simple lines (2 points) or chained-lines (more than 2 points) can be produced. A polygon must contains at least 3 points. Pressing the key `escape` during the editing stops the process.
 
 ![rect](http://latexdraw.sourceforge.net/images2/rectangle.png)
 ![ellipse](http://latexdraw.sourceforge.net/images2/ellipse.png)
 ![triangle](http://latexdraw.sourceforge.net/images2/triangle.png)
 ![rhombus](http://latexdraw.sourceforge.net/images2/rhombus.png)
-Rectangles, ellipses, triangle, and rhombuses can be created using the same process: a drag-and-drop (DnD, press-move*-release) must be performed on the canvas to produce the shape. Pressing the key 'escape' during the editing stops the process.
+Rectangles, ellipses, triangle, and rhombuses can be created using the same process: a drag-and-drop (DnD, press-move*-release) must be performed on the canvas to produce the shape. Pressing the key `escape` during the editing stops the process.
 
 ![square](http://latexdraw.sourceforge.net/images2/square.png)
 ![circle](http://latexdraw.sourceforge.net/images2/circle.png)
 ![Arc](http://latexdraw.sourceforge.net/images2/Arc.png)
-Squares circles, and arcs can be created using the same process: a drag-and-drop (DnD, press-move*-release) must be performed on the canvas to produce the shape. Contrary to rectangles and co, the position of the mouse pressure identifies the centre of the shape. Moving the mouse thus defines their width. Pressing the key 'escape' during the editing stops the process.
+Squares circles, and arcs can be created using the same process: a drag-and-drop (DnD, press-move*-release) must be performed on the canvas to produce the shape. Contrary to rectangles and co, the position of the mouse pressure identifies the centre of the shape. Moving the mouse thus defines their width. Pressing the key `escape` during the editing stops the process.
 
 ![Dot](http://latexdraw.sourceforge.net/images2/dot.png)
 ![Grid](http://latexdraw.sourceforge.net/images2/grid.png)
@@ -43,7 +43,7 @@ Dots, grids and axes can be created by clicking on the canvas.
 As grids and axes, text shapes can be created by clicking on the canvas. Then, a text field appears to define the text following the LaTeX format.More details on how to obtain a LaTeX rendering is provided in the next section.
 
 ![Freehand](http://latexdraw.sourceforge.net/images2/Draw.png)
-Freehand shapes can be created by pressing on the canvas on moving the mouse. Points are created until releasing the mouse button. Pressing the key 'escape' during the editing stops the process.
+Freehand shapes can be created by pressing on the canvas on moving the mouse. Points are created until releasing the mouse button. Pressing the key `escape` during the editing stops the process.
 
 ![Picture](http://latexdraw.sourceforge.net/images2/image-x-generic.png)
 Pictures can be added to a drawing. Clicking on the canvas shows a file chooser that permits to select the picture to include. It is not possible to include ps/pdf pictures yet. To be usable in the LaTeX environment, the picture is converted in postscript. So, a ps file is normally created near the original file. This ps file is used during the compilation in pdf/ps and in the pstricks code.
@@ -59,8 +59,13 @@ PSTricks code can be inserted in the drawing (converted in shapes). Clicking on 
 Texts added to a drawing can be rendered in LaTeX. LaTeX commands may need specific packages to be complied. These packages can be defined by clicking on the button: ![LaTeX package icon](http://latexdraw.sourceforge.net/images2/text.png) at the bottom of the user interface. A text area appears and the package can be put there. 
 ![Adding packages](http://latexdraw.sourceforge.net/images2/textpackages.png)
 
-Recurrent packages can be put in the preferences dialogue box (Edit -> Preferences -> LaTeX tab).
+Recurrent packages can be put in the preferences dialogue box (`Edit` -> `Preferences` -> `LaTeX` tab).
 ![Adding packages](http://latexdraw.sourceforge.net/images2/prefpackages.png)
+
+In the text field you can write as in your LaTeX editor. For instance, you can set the font size by typing in the text field: `\Huge my text`. Commands used in one text shape do not have any side effect on the other text shapes of the drawing.
+
+Typing the key combo `shift-enter` permits to create a new line in the text field (not in the rendered LaTeX text). For the moment, the commands `\\` and `\newline` do not create a new line in the rendered LaTeX text. So, the only way to do that is to use `\begin{tabular}`.
+
 
 If a text is not rendered in LaTeX, check the error message: put the cursor over the text, the error message should appear. 
 
@@ -70,13 +75,13 @@ Then, you can check that:
 * All the required packages are used. Maybe some math or internationalisation packages are missing. Check the wikibook on LaTeX, notably the [internationalisation](https://en.wikibooks.org/wiki/LaTeX/Internationalization) and [math](https://en.wikibooks.org/wiki/LaTeX/Mathematics) pages.
 * There is no LaTeX error
 * You have LaTeX and all the PSTricks packages installed
-* You specific correctly the folder that contains the LaTeX binaries (mostly for Windows): go in the preference dialogue box ("edit" -> "preferences") and set the folder ("LaTeX" tab -> "LaTeX binaries folder")
+* You specific correctly the folder that contains the LaTeX binaries (mostly for Windows): go in the preference dialogue box (`edit` -> `preferences`) and set the folder (`LaTeX` tab -> `LaTeX binaries folder`)
 
 ## Editing shapes
 
 ### Selecting shapes
 
-Shapes can be selected in the selection mode (button ![selection mode](http://latexdraw.sourceforge.net/images2/select.png)). A shape can be selected by clicking on it or by doing a drag-and-drop on the canvas to intersect the wanted shapes. All the shapes can be selected using the shortcut "ctrl+A".
+Shapes can be selected in the selection mode (button ![selection mode](http://latexdraw.sourceforge.net/images2/select.png)). A shape can be selected by clicking on it or by doing a drag-and-drop on the canvas to intersect the wanted shapes. All the shapes can be selected using the shortcut `ctrl+A`.
 
 ### Translating/scaling/rotating shapes
 
