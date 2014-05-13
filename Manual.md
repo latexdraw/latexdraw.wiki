@@ -1,4 +1,5 @@
 * [Requirements](https://github.com/arnobl/latexdraw/wiki/Manual#requirements)
+* [Installation](https://github.com/arnobl/latexdraw/wiki/Manual#installation)
 * [Presentation](https://github.com/arnobl/latexdraw/wiki/Manual#presentation)
 * [Shapes](https://github.com/arnobl/latexdraw/wiki/Manual#shapes)
 * [LaTeX text rendering](https://github.com/arnobl/latexdraw/wiki/Manual#latex-text-rendering)
@@ -8,6 +9,13 @@
 To run latexdraw, Java 7 (at least) must be installed. You can check your Java version here: https://www.java.com/en/download/installed.jsp.
 
 To produce LaTeX documents using PSTricks, LaTeX and its PSTricks package must be installed. On Windows using Miktex, you can use the package manager to look for pstricks. On linux, and usually with texlive, search for a package pstricks, such as texlive-pst-tools.
+
+### Installation
+On Windows you must use the install_windows.vbs to install LaTeXDraw. This script activates the "run as administrator" feature to install files in dedicated directories such as "Program Files". It may ask you your password.
+On Linux, the script install_debian_ubuntu will ask administrator privileges before launching the installer. This script simply runs gksu 'java -jar installer.jar'.
+On MacOSX, try to run the file installer.jar directly.
+
+If you are not able to install LaTeXDraw using these processes, the folder 'data' contains all the required files that you can put in a folder manually. To launch the application, runs the file latexdraw.jar.
 
 ## Presentation
 ![screenshot](http://latexdraw.sourceforge.net/images2/screenshot.png)
