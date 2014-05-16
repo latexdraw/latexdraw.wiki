@@ -1,9 +1,13 @@
+* [Supporting](https://github.com/arnobl/latexdraw/wiki/Manual#supporting)
 * [Requirements](https://github.com/arnobl/latexdraw/wiki/Manual#requirements)
 * [Installation](https://github.com/arnobl/latexdraw/wiki/Manual#installation)
 * [Presentation](https://github.com/arnobl/latexdraw/wiki/Manual#presentation)
 * [Shapes](https://github.com/arnobl/latexdraw/wiki/Manual#shapes)
 * [LaTeX text rendering](https://github.com/arnobl/latexdraw/wiki/Manual#latex-text-rendering)
 * [Editing shapes](https://github.com/arnobl/latexdraw/wiki/_preview#editing-shapes)
+
+### Supporting
+You can support this software by [making a donation](http://sourceforge.net/donate/index.php?group_id=156523), [reporting bugs](http://sourceforge.net/p/latexdraw/discussion/525822/), or [translating it](https://launchpad.net/latexdraw)</a>.
 
 ### Requirements
 To run latexdraw, Java 7 (at least) must be installed. You can check your Java version here: https://www.java.com/en/download/installed.jsp.
