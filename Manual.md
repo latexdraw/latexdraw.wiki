@@ -10,15 +10,17 @@
 ### How to report a bug
 
 Before reporting a bug, please check the following elements:
-- Make sure you use the latest LaTeXDraw version.
-- For Linux users, make sure you use the OracleJDK and not the OpenJDK (that does not work correctly). I know, Oracle is Evil regarding open-sourcing, but I had just so many problems related the OpenJDK.
-- Check with and without the hardware acceleration. To do so, go in the preferences, in the quality tab, and check/uncheck the OpenGL check box. This option may lead to glitches with some graphical cards.
+- Make sure you use the **latest LaTeXDraw version**.
 
-If you still have a problem, please do the following steps while reporting the bug:
-- Copy/paste in the bug report the information provided in the "system" tab you can find here: "Help" menu -> "About LateXDraw" menu item -> "system" tab.
-- Provide either a scenario that I can execute to reproduce the problem, or an SVG document plus some instructions regarding the problem.
-- Be nice. You did not pay for the software and I develop it on my free time since more than one decade.
-- Report your bug either here: https://launchpad.net/latexdraw, the official bug report system, or here: https://sourceforge.net/p/latexdraw/bugs/?source=navbar
+- **For Linux users, make sure you use the OracleJDK and not the OpenJDK** (that does not work correctly). I know, Oracle is Evil regarding open-sourcing, but I had so many problems related the OpenJDK that I now advise the use of the OracleJDK.
+- **Check with and without the hardware acceleration**. To do so, go in the preferences, in the quality tab, and check/uncheck the OpenGL check box. This option may lead to glitches with some graphical cards. If you cannot access the preferences through the user interface (e.g. the screen is white without any widget accessible), you can modify the preferences file that is located: ~/.latexdraw/.preferences.xml on Linux; AppData\Local\latexdraw\.preferences.xml on Windows (AppData may be a hidden directory); /Library/Preferences/latexdraw/.preferences.xml on MacOSX. Then, modify or create the .preferences.xml file [as explained here](https://bugs.launchpad.net/latexdraw/+bug/1581483/comments/3).
+
+**If you still have a problem**, please do the following steps while reporting the bug:
+- **Copy/paste in the bug report** the information provided in the "system" tab you can find here: "Help" menu -> "About LateXDraw" menu item -> "system" tab.
+
+- **Provide either a scenario** that I can execute to reproduce the problem, or an SVG document plus some instructions regarding the problem.
+- **Be nice**. You did not pay for the software and I develop it on my free time since more than one decade.
+- **Report your bug** either here: https://launchpad.net/latexdraw, the official bug report system, or here: https://sourceforge.net/p/latexdraw/bugs/?source=navbar
 
 
 ### Supporting
