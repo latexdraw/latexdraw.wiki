@@ -21,7 +21,7 @@ Before reporting a bug, please check the following elements:
 - **Check with and without the hardware acceleration**. To do so, go in the preferences, in the quality tab, and check/uncheck the OpenGL check box. This option may lead to glitches with some graphical cards. If you cannot access the preferences through the user interface (e.g. the screen is white without any widget accessible), you can modify the preferences file that is located: ~/.latexdraw/.preferences.xml on Linux; AppData\Local\latexdraw\.preferences.xml on Windows (AppData may be a hidden directory); /Library/Preferences/latexdraw/.preferences.xml on MacOSX. Then, modify or create the .preferences.xml file [as explained here](https://bugs.launchpad.net/latexdraw/+bug/1581483/comments/3).
 
 **If you still have a problem**, please do the following steps while reporting the bug:
-- **Copy/paste in the bug report or on the forum** the information provided in the "system" tab you can find here: "Help" menu -> "About LateXDraw" menu item -> "system" tab.
+- **Copy/paste in a bug report or on the forum** the information provided in the "system" tab you can find here: "Help" menu -> "About LateXDraw" menu item -> "system" tab.
 
 - **Provide either a scenario** that I can execute to reproduce the problem, or an SVG document plus some instructions regarding the problem.
 - **Be nice**. You did not pay for the software and I develop it on my free time since more than one decade.
