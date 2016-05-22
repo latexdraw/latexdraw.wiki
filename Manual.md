@@ -16,7 +16,7 @@ Before reporting a bug, please check the following elements:
 
 - **Did it work with the previous release?** Please download the previous version and check whether the problem was already here.
 
-- **Do you have LaTeX and some required packages installed?** The required packages are: ``pstricks`, `pstricks-add`, `pst-grad`, `pst-plot`, `geometry`.
+- **Do you have LaTeX and some required packages installed?** The required packages are: ``pstricks`, `pstricks-add`, `pst-grad`, `pst-plot`, `geometry`, `pst-tools`.
 
 - **With MikTeX, check that the auto-install of missing packages is enable.** MikTeX can install on-demand (during the compilation of a document) the missing packages. Go in the MikTeX preferences to check that this feature is enable (either 'yes' or 'ask me first'), as depicted by the following screenshot:
 
