@@ -16,7 +16,11 @@ Before reporting a bug, please check the following elements:
 
 - **Did it work with the previous release?** Please download the previous version and check whether the problem was already here.
 
-- **Do you have LaTeX and some required packages installed?** The required packages are: `epsfig`, `pstricks` (`pstricks-base`, `pstricks-add`), `pst-grad`, `pst-plot`, `geometry`.
+- **Do you have LaTeX and some required packages installed?** The required packages are: ``pstricks`, `pstricks-add`, `pst-grad`, `pst-plot`, `geometry`.
+
+- **With MikTeX, check that the auto-install of missing packages is enable.** MikTeX can install on-demand (during the compilation of a document) the missing packages. Go in the MikTeX preferences to check that this feature is enable (either 'yes' or 'ask me first'), as depicted by the following screenshot:
+
+![miktext config](http://latexdraw.sourceforge.net/images2/miktex.png)
 
 - **Check with and without the hardware acceleration**. To do so, go in the preferences, in the quality tab, and check/uncheck the OpenGL check box. This option may lead to glitches with some graphical cards. If you cannot access the preferences through the user interface (e.g. the screen is white without any widget accessible), you can modify the preferences file that is located: ~/.latexdraw/.preferences.xml on Linux; AppData\Local\latexdraw\.preferences.xml on Windows (AppData may be a hidden directory); /Library/Preferences/latexdraw/.preferences.xml on MacOSX. Then, modify or create the .preferences.xml file [as explained here](https://bugs.launchpad.net/latexdraw/+bug/1581483/comments/3).
 
