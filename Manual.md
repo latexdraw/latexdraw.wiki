@@ -38,7 +38,7 @@ Before reporting a bug, please check the following elements:
 You can support this software by [making a donation](http://sourceforge.net/donate/index.php?group_id=156523), [reporting bugs](http://sourceforge.net/p/latexdraw/discussion/525822/), or [translating it](https://launchpad.net/latexdraw)</a>.
 
 ### Requirements
-To run latexdraw, Java 7 (at least) must be installed. You can check your Java version here: https://www.java.com/en/download/installed.jsp.
+To run latexdraw, Java 8 (at least) must be installed. You can check your Java version here: https://www.java.com/en/download/installed.jsp.
 
 To produce LaTeX documents using PSTricks, LaTeX and its PSTricks package must be installed. On Windows using Miktex, you can use the package manager to look for pstricks. On linux, and usually with texlive, search for a package pstricks, such as texlive-pst-tools.
 
