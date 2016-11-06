@@ -1,3 +1,4 @@
+* [Current issues](https://github.com/arnobl/latexdraw/wiki/Manual#current-issues)
 * [How to report a bug](https://github.com/arnobl/latexdraw/wiki/Manual#how-to-report-a-bug)
 * [Supporting](https://github.com/arnobl/latexdraw/wiki/Manual#supporting)
 * [Requirements](https://github.com/arnobl/latexdraw/wiki/Manual#requirements)
@@ -6,6 +7,10 @@
 * [Shapes](https://github.com/arnobl/latexdraw/wiki/Manual#shapes)
 * [LaTeX text rendering](https://github.com/arnobl/latexdraw/wiki/Manual#latex-text-rendering)
 * [Editing shapes](https://github.com/arnobl/latexdraw/wiki/Manual#editing-shapes)
+
+### Current issues
+
+- **Check with and without the hardware acceleration**. To do so, go in the preferences, in the quality tab, and check/uncheck the OpenGL check box. This option may lead to glitches with some graphical cards. If you cannot access the preferences through the user interface (e.g. the screen is white without any widget accessible), you can modify the preferences file that is located: ~/.latexdraw/.preferences.xml on Linux; AppData\Local\latexdraw\.preferences.xml on Windows (AppData may be a hidden directory); /Library/Preferences/latexdraw/.preferences.xml on MacOSX. Then, modify or create the .preferences.xml file [as explained here](https://bugs.launchpad.net/latexdraw/+bug/1581483/comments/3).
 
 ### How to report a bug
 
@@ -22,7 +27,7 @@ Before reporting a bug, please check the following elements:
 
 ![miktext config](http://latexdraw.sourceforge.net/images2/miktex.png)
 
-- **Check with and without the hardware acceleration**. To do so, go in the preferences, in the quality tab, and check/uncheck the OpenGL check box. This option may lead to glitches with some graphical cards. If you cannot access the preferences through the user interface (e.g. the screen is white without any widget accessible), you can modify the preferences file that is located: ~/.latexdraw/.preferences.xml on Linux; AppData\Local\latexdraw\.preferences.xml on Windows (AppData may be a hidden directory); /Library/Preferences/latexdraw/.preferences.xml on MacOSX. Then, modify or create the .preferences.xml file [as explained here](https://bugs.launchpad.net/latexdraw/+bug/1581483/comments/3).
+- **Did you look at "the current issues"** section?
 
 - **Does the problem still occur using the latest development version?** [See here to download it](https://ci.inria.fr/malai/job/latexdraw/lastBuild/net.sf.latexdraw$latexdraw.core/).
 
