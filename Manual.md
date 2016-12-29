@@ -29,7 +29,7 @@ Before reporting a bug, please check the following elements:
 
 - **Did you look at "the current issues"** section?
 
-- **Does the problem still occur using the latest development version?** [See here to download it](https://ci.inria.fr/malai/job/latexdraw/lastBuild/net.sf.latexdraw$latexdraw.core/).
+- **Does the problem still occur using the latest development version?** [See here to download it for Windows and Linux](https://ci.inria.fr/malai/job/latexdraw_bundle/lastBuild/) and [here for Mac](https://ci.inria.fr/malai/job/latexdraw/lastBuild/).
 
 **If you still have a problem**, please do the following steps while reporting the bug:
 - **Copy/paste in a bug report or on the forum** the information provided in the "system" tab you can find here: "Help" menu -> "About LateXDraw" menu item -> "system" tab.
