@@ -3,10 +3,12 @@
 * [Supporting](https://github.com/arnobl/latexdraw/wiki/Manual#supporting)
 * [Requirements](https://github.com/arnobl/latexdraw/wiki/Manual#requirements)
 * [Installation](https://github.com/arnobl/latexdraw/wiki/Manual#installation)
+* [Pictures](https://github.com/arnobl/latexdraw/wiki/Manual#Inserting--converting-pictures)
 * [Presentation](https://github.com/arnobl/latexdraw/wiki/Manual#presentation)
 * [Shapes](https://github.com/arnobl/latexdraw/wiki/Manual#shapes)
 * [LaTeX text rendering](https://github.com/arnobl/latexdraw/wiki/Manual#latex-text-rendering)
 * [Editing shapes](https://github.com/arnobl/latexdraw/wiki/Manual#editing-shapes)
+
 
 ### Current issues
 
@@ -56,6 +58,13 @@ On Linux, the script install_debian_ubuntu will ask administrator privileges bef
 On MacOSX, try to run the file installer.jar directly.
 
 If you are not able to install LaTeXDraw using these processes, the folder 'data' contains all the required files that you can put in a folder manually. To launch the application, runs the file latexdraw.jar.
+
+## Inserting / converting pictures
+
+Since the version 4.0, the program `convert` provided by _ImageMagick_ is used to automatically convert: eps/pdf images in a raster format (to be used within LaTeXDraw); raster pictures (png/jpg/etc.) in eps (required by the LaTeX compilation).
+You can either install _ImageMagick_ (available on Linux repositories, or see: [https://imagemagick.org](https://imagemagick.org)) or convert manually (using Gimp, Inkscape, etc.) to have at the same folder two pictures, one EPS and one in a raster format, for example:<br />
+`C://foo/bar/pic.png`<br />
+`C://foo/bar/pic.eps`<br />
 
 ## Presentation
 ![screenshot](http://latexdraw.sourceforge.net/images2/screenshot.png)
