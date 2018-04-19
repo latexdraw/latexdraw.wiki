@@ -3,7 +3,7 @@
 * [Supporting](https://github.com/arnobl/latexdraw/wiki/Manual#supporting)
 * [Requirements](https://github.com/arnobl/latexdraw/wiki/Manual#requirements)
 * [Installation](https://github.com/arnobl/latexdraw/wiki/Manual#installation)
-* [Pictures](https://github.com/arnobl/latexdraw/wiki/Manual#Inserting--converting-pictures)
+* [Pictures](https://github.com/arnobl/latexdraw/wiki/Manual#inserting--converting-pictures)
 * [Presentation](https://github.com/arnobl/latexdraw/wiki/Manual#presentation)
 * [Shapes](https://github.com/arnobl/latexdraw/wiki/Manual#shapes)
 * [LaTeX text rendering](https://github.com/arnobl/latexdraw/wiki/Manual#latex-text-rendering)
