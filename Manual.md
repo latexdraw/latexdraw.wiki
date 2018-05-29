@@ -22,11 +22,13 @@ The workaround consists of installing LaTeXDraw using a X11 session, or manually
 Before reporting a bug, please check the following elements:
 - Make sure you use the **latest LaTeXDraw version**.
 
+- Make sure that your LaTeX installation is up to date (in particular for export / compilation issues). In particular with MikTeX, [run the update utilities](https://miktex.org/howto/update-miktex) to check that. We already faced errors solved by updating MikTeX.
+
 - **For Linux users, make sure you use the OracleJDK and not the OpenJDK** (that does not work correctly). I know, Oracle is Evil regarding open-sourcing, but I had so many problems related the OpenJDK that I now advise the use of the OracleJDK.
 
 - **Did it work with the previous release?** Please download the previous version and check whether the problem was already here.
 
-- **Do you have LaTeX and some required packages installed?** The required packages are: ``pstricks`, `pstricks-add`, `pst-grad`, `pst-plot`, `geometry`, `pst-tools`.
+- **Do you have LaTeX and some required packages installed?** The required packages are: `pstricks`, `pstricks-add`, `pst-grad`, `pst-plot`, `geometry`, `pst-tools`.
 
 - **With MikTeX, check that the auto-install of missing packages is enable.** MikTeX can install on-demand (during the compilation of a document) the missing packages. Go in the MikTeX preferences to check that this feature is enable (either 'yes' or 'ask me first'), as depicted by the following screenshot:
 
