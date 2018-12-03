@@ -14,8 +14,17 @@
 
 - **Check with and without the hardware acceleration**. To do so, go in the preferences, in the quality tab, and check/uncheck the OpenGL check box. This option may lead to glitches with some graphical cards. If you cannot access the preferences through the user interface (e.g. the screen is white without any widget accessible), you can modify the preferences file that is located: ~/.latexdraw/.preferences.xml on Linux; AppData\Local\latexdraw\.preferences.xml on Windows (AppData may be a hidden directory); /Library/Preferences/latexdraw/.preferences.xml on MacOSX. Then, modify or create the .preferences.xml file [as explained here](https://bugs.launchpad.net/latexdraw/+bug/1581483/comments/3).
 
-- **Installation on Linux+Wayland**. on Linux with Wayland, the installation will fail since Wayland forbids graphical applications to run in sudo/su mode. [See this discussion](https://bugzilla.redhat.com/show_bug.cgi?id=1274451).
+- **Installation on Linux+Wayland**. On Linux with Wayland, the installation will fail since Wayland forbids graphical applications to run in sudo/su mode. [See this discussion](https://bugzilla.redhat.com/show_bug.cgi?id=1274451).
 The workaround consists of installing LaTeXDraw using a X11 session, or manually (see below). We will fix that in a next release.
+
+- **Characters not supported**. Some languages are not fully supported yet (chinese, thai, etc.).
+To overcome this issue, you can use specific LaTeX packages to work with PDFLaTeX ([see the discussion](https://answers.launchpad.net/latexdraw/+question/110547) on this problem):
+```latex
+\usepackage{CJKutf8}
+\newcommand*{\CH}[1]{\begin{CJK}{UTF8}{gbsn}#1\end{CJK}}
+\newcommand*{\JA}[1]{\begin{CJK}{UTF8}{ipxm}#1\end{CJK}}
+\newcommand*{\KO}[1]{\begin{CJK}{UTF8}{mj}#1\end{CJK}}
+```
 
 ### How to report a bug
 
