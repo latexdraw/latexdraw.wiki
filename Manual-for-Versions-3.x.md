@@ -65,8 +65,36 @@ To produce LaTeX documents using PSTricks, LaTeX and its PSTricks package must b
 
 ### Installation
 On Windows you must use the install_windows.vbs to install LaTeXDraw. This script activates the "run as administrator" feature to install files in dedicated directories such as "Program Files". It may ask you your password.
+
 On Linux, the script install_debian_ubuntu will ask administrator privileges before launching the installer. This script simply runs gksu 'java -jar installer.jar'.
+Warning: on Fedora 25 with Wayland, the installation will fail since Wayland forbids graphical applications
+to run in sudo/su mode. See: https://bugzilla.redhat.com/show_bug.cgi?id=1274451
+The workaround consists of installing LaTeXDraw using a X11 sessions, or manually (see below). We will fix that in a next release.
+
 On MacOSX, try to run the file installer.jar directly.
+A Mac app bundle is now available so that you should not use this installer.
+See: https://sourceforge.net/projects/latexdraw/files/latexdraw/
+
+If you want to manually launch the installer (i.e. without through a script as explained above)
+in a console, the command is `java -jar installer.jar` (but you must have admin rights).
+
+The shared templates are located in the following folder:
+ - for Unix, `/usr/share/latexdraw`
+ - for Mac OS X, `/Users/Shared/latexdraw`
+ - for Vista, `ProgramData\latexdraw`
+ - for other Windows, `All Users\Application Data\latexdraw`
+
+For Linux, the installer will create a script in `/usr/bin` to launch LaTeXDraw (if the installer is launched as root).
+On Windows the installer creates a shortcut.
+
+The first execution of LaTeXDraw will create the profile of the current user in the following location:
+ - for Unix, `~/.latexdraw`
+ - for Max OS X, `<user>/Library/Preferences/latexdraw`
+ - for Vista, `<user>\AppData\Local\latexdraw`
+ - for other Windows, `<user>\Application Data\latexdraw`
+
+This profile contains the preferences of the user and its templates.
+
 
 If you are not able to install LaTeXDraw using these processes, the folder 'data' contains all the required files that you can put in a folder manually. To launch the application, runs the file latexdraw.jar.
 
