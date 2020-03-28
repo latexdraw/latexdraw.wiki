@@ -1,13 +1,13 @@
-* [Current issues](https://github.com/arnobl/latexdraw/wiki/Manual#current-issues)
-* [How to report a bug](https://github.com/arnobl/latexdraw/wiki/Manual#how-to-report-a-bug)
-* [Supporting](https://github.com/arnobl/latexdraw/wiki/Manual#supporting)
-* [Requirements](https://github.com/arnobl/latexdraw/wiki/Manual#requirements)
-* [Installation](https://github.com/arnobl/latexdraw/wiki/Manual#installation)
-* [Pictures](https://github.com/arnobl/latexdraw/wiki/Manual#inserting--converting-pictures)
-* [Presentation](https://github.com/arnobl/latexdraw/wiki/Manual#presentation)
-* [Shapes](https://github.com/arnobl/latexdraw/wiki/Manual#shapes)
-* [LaTeX text rendering](https://github.com/arnobl/latexdraw/wiki/Manual#latex-text-rendering)
-* [Editing shapes](https://github.com/arnobl/latexdraw/wiki/Manual#editing-shapes)
+* [Current issues](#current-issues)
+* [How to report a bug](#how-to-report-a-bug)
+* [Supporting](#supporting)
+* [Requirements](#requirements)
+* [Installation](#installation)
+* [Pictures](#inserting--converting-pictures)
+* [Presentation](#presentation)
+* [Shapes](#shapes)
+* [LaTeX text rendering](#latex-text-rendering)
+* [Editing shapes](#editing-shapes)
 
 
 ### Current issues
