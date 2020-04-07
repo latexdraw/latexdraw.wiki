@@ -8,6 +8,10 @@ The manual for the 3.x releases is here:
 
 ### Current issues
 
+- MacOsX installer: **“LaTeXDraw” is damaged and can't be opened. You should eject the disk image.**
+You can either try this fix: https://osxdaily.com/2019/02/13/fix-app-damaged-cant-be-opened-trash-error-mac/
+or use the binaries (instead of the installer): https://sourceforge.net/projects/latexdraw/files/latexdraw/4.0.0/
+
 - **Characters not supported**. Some languages are not fully supported yet (chinese, thai, etc.).
 To overcome this issue, you can use specific LaTeX packages to work with PDFLaTeX ([see the discussion](https://answers.launchpad.net/latexdraw/+question/110547) on this problem):
 ```latex
