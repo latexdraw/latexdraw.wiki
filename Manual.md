@@ -21,7 +21,7 @@ To overcome this issue, you can use specific LaTeX packages to work with PDFLaTe
 \newcommand*{\KO}[1]{\begin{CJK}{UTF8}{mj}#1\end{CJK}}
 ```
 
-- On Windows, LaTeXDraw does not detect (the correct) LaTeX binaries. In fact it is not an issue of LaTeXDraw but a problem in your LaTeX installation. Your PATH is not up to date. See this discussion for a fix:
+- On Windows, LaTeXDraw may not detect (the correct) LaTeX binaries. In fact it is not an issue of LaTeXDraw but a problem in your LaTeX installation. Your PATH is not up to date. See this discussion for a fix:
 https://github.com/latexdraw/latexdraw/issues/27#issuecomment-623427572
 
 ### How to report a bug
